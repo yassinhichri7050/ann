@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">ProNotes</string>
+    
+    <!-- MainActivity -->
+    <string name="welcome_title">Pro Notes</string>
+    <string name="welcome_description">Your simple and elegant note-taking companion. Create, organize, and manage your notes with ease.</string>
+    <string name="open_notes_button">Open Notepad</string>
+    <string name="change_theme">Change Theme</string>
+    
+    <!-- NotesActivity -->
+    <string name="notes_title">Notepad</string>
+    <string name="note_title_hint">Note Title</string>
+    <string name="note_content_hint">Note Content</string>
+    <string name="add_image_button">Add Image</string>
+    <string name="save_note_button">Save Note</string>
+    <string name="no_notes_yet">No notes yet. Create your first note!</string>
+    
+    <!-- Theme Dialog -->
+    <string name="theme_dialog_title">Choose Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_green">Green</string>
+    
+    <!-- Messages -->
+    <string name="note_saved">Note saved successfully</string>
+    <string name="fill_all_fields">Please fill in the title and content</string>
+    <string name="image_preview">Image Preview</string>
+</resources>

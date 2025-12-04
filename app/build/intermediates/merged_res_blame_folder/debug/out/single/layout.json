@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-mergeDebugResources-37:\\layout\\item_note.xml",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\layout\\item_note.xml"
+    },
+    {
+        "merged": "com.pronotes.app-mergeDebugResources-37:/layout/activity_main.xml",
+        "source": "com.pronotes.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-mergeDebugResources-37:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.pronotes.app-mergeDebugResources-37:/layout/activity_notes.xml",
+        "source": "com.pronotes.app-main-40:/layout/activity_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-mergeDebugResources-37:\\layout\\activity_notes.xml",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\layout\\activity_notes.xml"
+    }
+]

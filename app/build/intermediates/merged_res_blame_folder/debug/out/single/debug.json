@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-merged_res-38:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.pronotes.app-merged_res-38:/layout_activity_notes.xml.flat",
+        "source": "com.pronotes.app-main-40:/layout/activity_notes.xml"
+    },
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-merged_res-38:\\menu_main_menu.xml.flat",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\menu\\main_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-merged_res-38:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-merged_res-38:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.pronotes.app-merged_res-38:/layout_activity_main.xml.flat",
+        "source": "com.pronotes.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-merged_res-38:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-merged_res-38:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-merged_res-38:\\layout_item_note.xml.flat",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\layout\\item_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-merged_res-38:\\layout_activity_notes.xml.flat",
+        "source": "C:\\Users\\yassi\\.gradle\\daemon\\9.0-milestone-1\\com.pronotes.app-main-40:\\layout\\activity_notes.xml"
+    }
+]

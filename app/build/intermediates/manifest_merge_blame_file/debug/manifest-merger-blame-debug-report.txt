@@ -1,0 +1,167 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.pronotes.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Permissions for accessing images from gallery -->
+12
+13
+14    <!-- For Android 13+ (API 33+) -->
+15    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+15-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:8:5-9:63
+15-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:9:9-60
+16
+17    <!-- For Android 12 and below -->
+18    <uses-permission
+18-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:12:5-14:38
+19        android:name="android.permission.READ_EXTERNAL_STORAGE"
+19-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:13:9-64
+20        android:maxSdkVersion="32" />
+20-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:14:9-35
+21
+22    <permission
+22-->[androidx.core:core:1.12.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+23        android:name="com.pronotes.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.12.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.12.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.pronotes.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.12.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.12.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:16:5-48:19
+29        android:allowBackup="true"
+29-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:17:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.12.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\102bb4ca6e8b3e009636483291d8df3f\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+31        android:dataExtractionRules="@xml/data_extraction_rules"
+31-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:18:9-65
+32        android:debuggable="true"
+33        android:extractNativeLibs="false"
+34        android:fullBackupContent="@xml/backup_rules"
+34-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:19:9-54
+35        android:icon="@drawable/ic_launcher"
+35-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:20:9-45
+36        android:label="@string/app_name"
+36-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:21:9-41
+37        android:supportsRtl="true"
+37-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:22:9-35
+38        android:testOnly="true"
+39        android:theme="@style/Theme.ProNotes" >
+39-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:23:9-46
+40
+41        <!-- Main Activity - Launcher -->
+42        <activity
+42-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:27:9-35:20
+43            android:name="com.pronotes.app.MainActivity"
+43-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:28:13-41
+44            android:exported="true"
+44-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:29:13-36
+45            android:theme="@style/Theme.ProNotes" >
+45-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:30:13-50
+46            <intent-filter>
+46-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:31:13-34:29
+47                <action android:name="android.intent.action.MAIN" />
+47-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:32:17-69
+47-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:32:25-66
+48
+49                <category android:name="android.intent.category.LAUNCHER" />
+49-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:33:17-77
+49-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:33:27-74
+50            </intent-filter>
+51        </activity>
+52
+53        <!-- Notes Activity -->
+54        <activity
+54-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:38:9-46:20
+55            android:name="com.pronotes.app.NotesActivity"
+55-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:39:13-42
+56            android:exported="false"
+56-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:40:13-37
+57            android:parentActivityName="com.pronotes.app.MainActivity"
+57-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:42:13-55
+58            android:theme="@style/Theme.ProNotes" >
+58-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:41:13-50
+59            <meta-data
+59-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:43:13-45:49
+60                android:name="android.support.PARENT_ACTIVITY"
+60-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:44:17-63
+61                android:value=".MainActivity" />
+61-->C:\Users\yassi\Desktop\androidd\app\src\main\AndroidManifest.xml:45:17-46
+62        </activity>
+63
+64        <provider
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\16e1ca2dbf3336e4a8c39f1d6180e464\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+65            android:name="androidx.startup.InitializationProvider"
+65-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\16e1ca2dbf3336e4a8c39f1d6180e464\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+66            android:authorities="com.pronotes.app.androidx-startup"
+66-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\16e1ca2dbf3336e4a8c39f1d6180e464\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+67            android:exported="false" >
+67-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\16e1ca2dbf3336e4a8c39f1d6180e464\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+68            <meta-data
+68-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\16e1ca2dbf3336e4a8c39f1d6180e464\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+69-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\16e1ca2dbf3336e4a8c39f1d6180e464\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+70                android:value="androidx.startup" />
+70-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\16e1ca2dbf3336e4a8c39f1d6180e464\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\db14e61c619d750b32efccf76a2b868d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+72-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\db14e61c619d750b32efccf76a2b868d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+73                android:value="androidx.startup" />
+73-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\db14e61c619d750b32efccf76a2b868d\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+74            <meta-data
+74-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+75                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+76                android:value="androidx.startup" />
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+77        </provider>
+78
+79        <receiver
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+80            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+81            android:directBootAware="false"
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+82            android:enabled="true"
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+83            android:exported="true"
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+84            android:permission="android.permission.DUMP" >
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+86                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+89                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+92                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+95                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+95-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yassi\.gradle\caches\9.0-milestone-1\transforms\7d0839d17f83ba0f2cbd69796685398f\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+96            </intent-filter>
+97        </receiver>
+98    </application>
+99
+100</manifest>
